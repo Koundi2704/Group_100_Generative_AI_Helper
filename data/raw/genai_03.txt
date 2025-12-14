@@ -1,0 +1,166 @@
+Sign up
+Sales: +1 (888) 99 FLARE
+
+
+
+		Platform
+														  Connectivity cloud Cloudflare’s connectivity cloud delivers 60+ networking, security, and performance services.  Enterprise For large and medium organizations  Small business For small organizations  Partner Become a Cloudflare partner    USE CASES  Modernize applications Accelerate performance Ensure app availability Optimize web experience  Modernize security VPN replacement Phishing protection Secure web apps and APIs  Modernize networks Coffee shop networking WAN modernization Simplify your corporate network    CXO TOPICS    Adopt AI Bring AI into workforces and digital experiences    AI security Secure agentic AI and GenAI applications    Data compliance Streamline compliance and minimize risk    Post-quantum cryptography Safeguard data and meet compliance standards    Industries Healthcare   Banking   Retail   Gaming   Public sector        Resources
+		Product guides  Reference architectures  Analyst reports 
+				  Engage   Events    Demos    Webinars    Workshops       Request a demo
+														ProductsPRODUCTS  Workspace security Zero trust network access Secure web gateway Email security Cloud access security broker  Application security L7 DDoS protection Web application firewall API security Bot management  Application performance CDN DNS Smart routing Load balancing  Networking and SASE L3/4 DDoS protection NaaS / SD-WAN Firewall-as-a-service Network Interconnect    PLANS & PRICING    Enterprise plans    Small business plans    Individual plans    Compare plans    GLOBAL SERVICES  Support and success bundles Optimized Cloudflare experience  Professional services Expert-led implementation  Technical account management Focused technical management  Security operations service Cloudflare monitoring and response   
+		Domain registration Buy and manage domains 
+		1.1.1.1 Free DNS resolver 
+		Resources
+		Product guides  Reference architectures  Analyst reports  Product demos and tours 
+		  Help me choose
+														DevelopersDOCUMENTATION  Developer library Documentation and guides  Application demos Explore what you can build  Tutorials Step-by-step build tutorials  Reference architecture Diagrams and design patterns    PRODUCTS  Artificial Intelligence   AI Gateway Observe, control AI apps   Workers AI Run ML models on our network  Compute   Observability Logs, metrics, and traces   Workers Build, deploy serverless apps  Media   Images Transform, optimize images   Realtime Build real-time audio/video apps  Storage & database   D1 Create serverless SQL databases   R2 Store data without costly egress fees    PLANS & PRICING  Workers Build and deploy serverless apps  Workers KV Serverless key-value store for apps  R2 Store data without costly egrees fees   
+		Explore projects Customer stories 
+		AI Demo in 30 seconds Quick guide to get started 
+		Explore Workers Playground Build, test, and deploy 
+		Developers Discord Join the community 
+		Start building
+		Partners
+						  Partner Network Grow, innovate and meet customer needs with Cloudflare  Partner Portal Find resources and register deals    PARTNERSHIP TYPES  PowerUP Program Grow your business while keeping your customers connected and secure  Technology Partners Explore our ecosystem of technology partners and integrators  Global System Integrators Support seamless large-scale digital transformation  Service Providers Discover our network of valued service providers   
+		Self-serve agency program Manage Self-Serve Accounts for your clients 
+		Peer-to-peer portal Traffic insights for your network 
+		Find a partner PowerUP your business - connect with Cloudflare Powered+ partners. 
+		 
+						ResourcesENGAGE  Demos + product tours On-demand product demos  Case studies Driving success with Cloudflare  Webinars Insightful discussions  Workshops Virtual workshops  Library Helpful guides, roadmaps, and more  Reports Insights from Cloudflare’s research  Blog Technical deep dives and product news  Learning center Educational tools and how-to content    BUILD    Reference architecture Technical guides    Solution + product guides Product documentation    Documentation Developer documentation    EXPLORE  
+		 theNET Executive insights for the digital enterprise  
+		 Cloudflare TV Innovative series and events  
+		 Cloudforce One Threat research and operations  
+				 Radar Internet traffic and security trends   
+		Analyst reports Industry research reports 
+		Events Upcoming regional events 
+		Trust, privacy, and compliance Compliance information and policies 
+		Support
+		Contact us  Community forum  Lost account access?  Developers Discord 
+		Get help  
+								CompanyCOMPANY INFO  Leadership Meet our leaders  Investor relations Investor information  Press Explore recent news  Careers Explore open roles    TRUST, PRIVACY, & SAFETY  Privacy Policy, data, and protection  Trust Policy, process, and safety  Compliance Certification and regulation  Transparency Policy and disclosures    PUBLIC INTEREST    Humanitarian Project Galileo    Government Athenian Project    Elections Cloudflare For Campaigns    Health Project Fair Shot   
+		Global network Global locations and status 
+Log inContact sales
+
+What is generative AI?
+Generative artificial intelligence (AI) is a type of computer program that can produce content in response to human prompts.
+		Learning CenterWhat is artificial intelligence (AI)?What is a large language model (LLM)?Machine learningGlossary
+Learning Objectives
+After reading this article you will be able to:
+		Define generative AI
+		Explain how generative AI works
+		List the benefits and drawbacks of generative AI
+RELATED CONTENT
+
+What is artificial intelligence (AI)?
+What is deep learning?
+What is machine learning?
+Predictive AI
+What is agentic AI?
+Want to keep learning?
+Subscribe to theNET, Cloudflare's monthly recap of the Internet's most popular insights!
+Email: *
+
+
+
+Subscribe to theNET
+Refer to Cloudflare's Privacy Policy to learn how we collect and process your personal data.
+Copy article link 
+What is generative AI?
+Generative artificial intelligence (AI) is a type of deep learning model that can produce text, images, computer code, and audiovisual content in response to prompts.
+Generative AI models are trained on vast quantities of raw data — generally, the same kinds of data they are built to produce. From that data, they learn to form responses, when given arbitrary inputs, that are statistically likely to be relevant for those inputs. For example, some generative AI models are trained on large amounts of text, in order to be able to respond to written prompts in a seemingly organic and original manner.
+In simpler terms, generative AI can react to requests much like human artists or authors, but more quickly. Whether the content these models generate can be considered "new" or "original" is up for debate, but in many cases they can match or exceed certain human creative abilities.
+Popular generative AI models include ChatGPT for text generation and DALL-E for image generation. Many organizations have built their own models as well.
+How does generative AI work?
+Machine learning, deep learning, and neural networks
+Generative AI is a type of machine learning, which means it relies on mathematical analysis to find relevant concepts, images, or patterns. It then uses this analysis to produce content that is statistically likely to be similar or related to the prompt it received.
+Specifically, generative AI relies on a type of machine learning called deep learning. Deep learning models are powerful enough to learn from unlabeled data. They use a type of computing architecture called a neural network. Such architectures are composed of multiple nodes that pass data to each other, similarly to how a human brain passes data via neurons. Neural networks are able to perform highly sophisticated and refined tasks.
+Transformers and self-attention
+Generative AI models that can interpret language need to understand more than individual words. They must be able to interpret entire sentences, paragraphs, and documents. Early machine learning models struggled with understanding entire sentences and would "forget" the beginning of a sentence by the time they reached the end, resulting in misinterpretation.
+Modern generative AI models use a specific kind of neural network called transformers. These use a capability called self-attention to detect how elements in a sequence are connected. Transformers enable generative AI models to do things like process and contextualize large blocks of text instead of just individual words and phrases.
+Training data
+In order to work well, generative AI models have to be fed a large amount of data: more data, in most cases, than a human could process over the course of a lifetime. For example, the large language model ChatGPT was trained on millions of documents. An image generator might be trained on millions of images, and a code generator on billions of lines of code.
+This training data is stored in a vector database. In such a database, points of data are stored as vectors — or, a set of coordinates within a multi-dimensional field. Just as latitude and longitude enable someone looking at a map to find nearby locations, storing data as vectors enables machine learning models to find "nearby" points of data. This allows models to make associations and understand the context of a word, an image, a sound, or any other type of content.
+Once the generative AI model reaches a certain level of fine tuning, it does not need quite as much data in order to produce a result. For example, voice-generating AI models may be trained on thousands of hours of vocal recordings. But once they are fine-tuned, some models only need a few seconds of a sample recording to realistically imitate someone's voice.
+Even after fine-tuning, many generative AI models (or their operators) continue to crawl the web for more content. They do this for a wide range of reasons, including retrieving up-to-date data in response to user requests and gathering more data for training.
+What are the benefits and drawbacks of generative AI?
+Generative AI models are growing in popularity, since they offer a number of potential benefits. These benefits include, but are not limited to:
+	•	Content ideation: The use of generative AI can help content creators come up with a creative direction more quickly.
+	•	Better chatbots: Generative AI models can be integrated into chatbots to better answer customer questions, engage prospects, and so on.
+	•	Enhanced research: Generative AI models can rapidly process vast amounts of data, including medical data or scientific studies, to aid in research.
+	•	Improved search results: Search engines and virtual assistants can incorporate generative AI capabilities to more quickly provide relevant information in response to queries.
+	•	Entertainment: Many people use publicly available generative AI tools solely for fun.
+	•	Quick software prototyping: An approach to software development called "vibe coding" has grown in popularity. In this approach, a developer relies upon a generative AI tool to create actual lines of code, providing only high-level directions to the tool.
+	•	Other benefits: AI is a rapidly growing field, and further benefits from generative AI are likely still yet to come.
+However, generative AI does come with its share of drawbacks, including:
+	•	Hallucination and other inaccuracies: Generative AI models are typically very good at identifying patterns, but sometimes they identify patterns that do not actually exist. This can result in the models providing false information, a phenomenon known as "hallucination." Additionally, generative AI models are only as accurate as the data they are fed, and fact-checking generative AI outputs can prove difficult without access to the source data.
+	•	Data leaks: Models can take the data they are fed in prompts and reveal it in unexpected contexts. Several large enterprises have accidentally leaked confidential information or source code in this way.
+	•	Negative impacts on content creators: Many generative AI models regularly crawl websites while sending very little referral traffic in return. This can harm content creators and publishers who depend on user traffic for revenue.
+	•	Accidental plagiarism or misuse of intellectual property: Because generative AI models are based on preexisting content, they may reproduce content they were fed without permission from that content's original author or copyright holder. Cloudflare helps protect AI models from accessing original content without permission via the AI Audit pay per crawl feature.
+	•	Malicious response manipulation: Attackers can feed data to a generative AI model that causes it to produce dangerous or unsafe information for other users.
+	•	Biases: Any biases in the information fed to a model as it is trained are likely to be retained or even exacerbated unless the model is fine-tuned to correct for them. And even then, ensuring results are free from bias without reviewing the entire training set is near-impossible.
+What is a large language model (LLM)?
+"Large language model" (LLM) is the technical term for generative AI models that process language and can generate text, including both human-spoken languages and programming languages. Popular LLMs include ChatGPT (from OpenAI), Llama (from Meta), Bard (from Google), Copilot (from GitHub), and Bing Chat (from Microsoft).
+What is an AI image generator?
+AI image generators work similarly to LLMs, but for images instead of text. DALL-E and Midjourney are two examples of popular generative AI-based image generators.
+Does Cloudflare support generative AI development?
+Cloudflare empowers developers and businesses to build their own generative AI models. Cloudflare offers Vectorize so that developers can generate and store embeddings on the Cloudflare global network from their own data, and Cloudflare Workers AI for running generative AI tasks on a global network of GPUs. Learn more about how Cloudflare is enabling the next generation of generative AI.
+GETTING STARTED
+		Free plans
+		Small business plans
+		For enterprises
+		Get a recommendation
+		Request a demo
+		Contact sales
+Artificial intelligence
+		What is artificial intelligence (AI)?
+		AI inference vs. training
+		History of AI
+Machine learning
+		What is machine learning?
+		What is deep learning?
+		What is a large language model (LLM)?
+		Low-rank adaptation (LoRA)
+		AI image generation
+Big data
+		What are embeddings?
+		What is big data?
+Glossary
+		Vector database
+		Predictive AI
+		ChatGPT plugins
+		Neural networks
+		What is generative AI?
+		What is natural language processing (NLP)?
+		AI hallucinations
+		AI quantization
+		OWASP Top 10 for LLMs
+		AI data poisoning
+		Retrieval augmented generation (RAG)
+		What is agentic AI?
+		Third wave of AI
+		What is vibe coding?
+		Model Context Protocol (MCP)
+		AI for cybersecurity
+Learning Center
+		Security Learning Center
+		CDN Learning Center
+		DDoS Learning Center
+		DNS Learning Center
+		Performance Learning Center
+		Serverless Learning Center
+		SSL Learning Center
+		Bots Learning Center
+		Cloud Learning Center
+		Access Management Learning Center
+		Network Layer Learning Center
+		Privacy Learning Center
+		Video Streaming Learning Center
+		Email Security Learning Center
+		Learning Center Home
+
+©
+ 
+2025
+ 
+Cloudflare, Inc.Privacy PolicyTerms of UseReport Security Issues
+
+Your Privacy ChoicesTrademark
